@@ -45,10 +45,13 @@
   nl.ex_eyebrow = 'Aankomende en recente beurzen';
   nl.ex_lede = 'Kom SoulScribe & EarthenGrace in het echt bekijken';
   nl.ex_dates_label = 'Data';
-  nl.ex_dates_value = '30–31 aug en 1 sep 2026';
+  nl.ex_dates_value = '10 jan 2027: 09:00–17:00<br>11 jan 2027: 09:00–20:00<br>12 jan 2027: 09:00–17:00';
+  nl.ex_loc_value = 'Stand N03T (Next Level, 1e verdieping) — Evenementenhal Gorinchem';
+  nl.ex_recent = 'Recent: Trendz / showUP, 30–31 aug en 1 sep 2026 · Stand L32T';
   nl.ex_add_cal = 'Toevoegen aan agenda';
   nl.ex_loc_label = 'Locatie';
   nl.ex_event_label = 'Evenement';
+  nl.ex_event_href = 'https://www.trendz-showup.nl/';
   nl.ex_event_link = 'Trendz / showUP-pagina';
   nl.ex_route_label = 'Route';
   nl.ex_route_link = 'Routebeschrijving';
