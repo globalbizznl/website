@@ -51,6 +51,7 @@
   nl.ex_add_cal = 'Toevoegen aan agenda';
   nl.ex_loc_label = 'Locatie';
   nl.ex_event_label = 'Evenement';
+  nl.ex_event_href = 'https://www.trendz-showup.nl/';
   nl.ex_event_link = 'Trendz / showUP-pagina';
   nl.ex_route_label = 'Route';
   nl.ex_route_link = 'Routebeschrijving';
